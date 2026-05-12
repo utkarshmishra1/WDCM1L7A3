@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Get Familiar with div, section &amp; span</title>
+  <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Get Familiar with <code>div</code>, <code>section</code> &amp; <code>span</code></h1>
+    <p>A quick guide to three of the most common grouping tags in HTML.</p>
+  </header>
+
+  <main>
+
+    <section class="example">
+      <h2>1. The <code>&lt;div&gt;</code> Tag</h2>
+      <p>
+        The <span class="highlight">div</span> tag is a <b>block-level container</b>.
+        It is used to group content together so we can style it or move it as one block.
+        A div always starts on a new line and takes the full width available.
+      </p>
+
+      <h3>Example:</h3>
+      <div class="card blue-card">
+        <h4>Blue Card</h4>
+        <p>This whole blue box is inside a <code>&lt;div&gt;</code>.</p>
+      </div>
+
+      <div class="card green-card">
+        <h4>Green Card</h4>
+        <p>This green box is another separate <code>&lt;div&gt;</code>.</p>
+      </div>
+
+      <div class="card orange-card">
+        <h4>Orange Card</h4>
+        <p>And this orange box is a third <code>&lt;div&gt;</code>.</p>
+      </div>
+    </section>
+
+    <section class="example">
+      <h2>2. The <code>&lt;section&gt;</code> Tag</h2>
+      <p>
+        The <span class="highlight">section</span> tag is also a block-level container,
+        but it carries <b>meaning</b>. It tells the browser, screen reader, and search
+        engines that the content inside belongs together as one logical section of the page.
+      </p>
+
+      <h3>Example &mdash; A news page divided into sections:</h3>
+
+      <section class="news">
+        <h4>Sports News</h4>
+        <p>India won the cricket match against Australia in a thrilling final over.</p>
+      </section>
+
+      <section class="news">
+        <h4>Technology News</h4>
+        <p>A new AI model can now translate over 100 languages with high accuracy.</p>
+      </section>
+
+      <section class="news">
+        <h4>Science News</h4>
+        <p>NASA has discovered water signals from a planet far outside our solar system.</p>
+      </section>
+    </section>
+
+    <section class="example">
+      <h2>3. The <code>&lt;span&gt;</code> Tag</h2>
+      <p>
+        The <span class="highlight">span</span> tag is an <b>inline container</b>.
+        Unlike div and section, it does NOT start on a new line. It is used to style
+        or group a small part of text inside a paragraph.
+      </p>
+
+      <h3>Example:</h3>
+      <p>
+        My favourite colour is <span class="red-text">red</span>,
+        my second favourite is <span class="blue-text">blue</span>,
+        and I really love <span class="green-text">green</span> too.
+      </p>
+
+      <p>
+        You can also use span to make a word
+        <span class="bold-text">bold</span>,
+        <span class="italic-text">italic</span>, or
+        <span class="big-text">larger</span> without breaking the line.
+      </p>
+    </section>
+
+    <section class="example">
+      <h2>4. Quick Comparison</h2>
+      <table border="2">
+        <tr>
+          <th>Tag</th>
+          <th>Type</th>
+          <th>Has Meaning?</th>
+          <th>Used For</th>
+        </tr>
+        <tr>
+          <td><code>&lt;div&gt;</code></td>
+          <td>Block-level</td>
+          <td>No</td>
+          <td>Generic grouping for styling or layout</td>
+        </tr>
+        <tr>
+          <td><code>&lt;section&gt;</code></td>
+          <td>Block-level</td>
+          <td>Yes (semantic)</td>
+          <td>Grouping related content with meaning</td>
+        </tr>
+        <tr>
+          <td><code>&lt;span&gt;</code></td>
+          <td>Inline</td>
+          <td>No</td>
+          <td>Styling small pieces of text within a line</td>
+        </tr>
+      </table>
+    </section>
+
+    <section class="example">
+      <h2>5. All Three Together</h2>
+      <p>Here is one paragraph using all three tags:</p>
+
+      <section class="combined">
+        <h3>My Profile</h3>
+        <div class="profile-box">
+          <p>
+            Hi, my name is <span class="name">Utkarsh</span>,
+            and I love learning <span class="skill">HTML</span> and
+            <span class="skill">CSS</span>. My favourite hobby is
+            <span class="hobby">coding</span>.
+          </p>
+        </div>
+      </section>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>I now understand how <code>div</code>, <code>section</code>, and <code>span</code> work together to organise a webpage.</p>
+  </footer>
+
+</body>
+</html>
